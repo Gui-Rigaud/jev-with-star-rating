@@ -1,0 +1,11 @@
+| condicao | modelo | primitivo | n | n_chamadas | acuracia_media_3reps | acuracia_voto_maj | erro_le_1_media_3reps | erro_le_1_voto_maj | mae_score_maj |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A | typesafe/jev-1.13 | score | 200 | 600 | 0.747 | 0.745 | 1 | 1 | 0.255 |
+| A | typesafe/jev-1.13 | choice | 200 | 600 | 0.893 | 0.89 | - | - | - |
+| A | typesafe/jev-1.13 | noul | 200 | 600 | 0.945 | 0.945 | - | - | - |
+| B | openai/gpt-4.1-nano | score | 195 | 195 | 0.713 | 0.713 | 0.995 | 0.995 | 0.292 |
+| B | openai/gpt-4.1-nano | choice | 196 | 196 | 0.862 | 0.862 | - | - | - |
+| B | openai/gpt-4.1-nano | noul | 193 | 193 | 0.927 | 0.927 | - | - | - |
+| C | openai/gpt-6-luna | score | 55 | 55 | 0.691 | 0.691 | 1 | 1 | 0.309 |
+| C | openai/gpt-6-luna | choice | 53 | 53 | 0.83 | 0.83 | - | - | - |
+| C | openai/gpt-6-luna | noul | 52 | 52 | 0.904 | 0.904 | - | - | - |

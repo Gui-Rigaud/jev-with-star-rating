@@ -1,0 +1,10 @@
+condicao,modelo,primitivo,n,acuracia_voto_maj,erro_le_1_voto_maj
+A,typesafe/jev-1.13,score,55,0.6727272727272727,1.0
+B,openai/gpt-4.1-nano,score,55,0.6363636363636364,0.9818181818181818
+C,openai/gpt-6-luna,score,55,0.6909090909090909,1.0
+A,typesafe/jev-1.13,choice,53,0.8490566037735849,
+B,openai/gpt-4.1-nano,choice,53,0.8301886792452831,
+C,openai/gpt-6-luna,choice,53,0.8301886792452831,
+A,typesafe/jev-1.13,noul,52,0.8846153846153846,
+B,openai/gpt-4.1-nano,noul,52,0.9038461538461539,
+C,openai/gpt-6-luna,noul,52,0.9038461538461539,

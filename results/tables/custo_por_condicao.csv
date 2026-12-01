@@ -1,0 +1,4 @@
+condicao,modelo,data_preco,n,n_total_com_variacoes,tokens_in_medio,tokens_out_medio,custo_1000_medido_usd,custo_1000_estimado_usd,custo_total_base_medido_usd,custo_total_experimento_medido_usd,custo_total_experimento_estimado_usd,divergencia_medido_vs_tabela_pct
+A,typesafe/jev-1.13,2026-11-30,1800,1800,754.6716666666666,28.06,0.03169621,0.03169621,0.057053178,0.057053178,0.057053178,0.0
+B,openai/gpt-4.1-nano,2026-11-30,584,587,626.6609589041096,14.529109589041095,0.0684777397260274,0.0684777397260274,0.039991,0.0402135,0.0402135,0.0
+C,openai/gpt-6-luna,2026-11-30,160,160,617.56875,23.86875,0.07369125,0.07369125000000001,0.0117906,0.0117906,0.011790600000000002,-1.4712766746194485e-14

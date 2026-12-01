@@ -1,0 +1,14 @@
+| condicao | modelo | primitivo | n | n_acertos | n_erros | auroc | conf_media_acerto | conf_media_erro | delta_confianca |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A | typesafe/jev-1.13 | score | 600 | 448 | 152 | 0.64 | 0.894 | 0.846 | 0.0478 |
+| A | typesafe/jev-1.13 | choice | 600 | 536 | 64 | 0.83 | 0.926 | 0.659 | 0.267 |
+| A | typesafe/jev-1.13 | noul | 600 | 567 | 33 | 0.876 | 0.764 | 0.325 | 0.439 |
+| A | typesafe/jev-1.13 | todos | 1800 | 1551 | 249 | 0.685 | 0.857 | 0.729 | 0.129 |
+| B | openai/gpt-4.1-nano | score | 195 | 139 | 56 | 0.628 | 0.873 | 0.838 | 0.0355 |
+| B | openai/gpt-4.1-nano | choice | 196 | 169 | 27 | 0.799 | 0.864 | 0.774 | 0.0898 |
+| B | openai/gpt-4.1-nano | noul | 193 | 179 | 14 | 0.73 | 0.787 | 0.707 | 0.0794 |
+| B | openai/gpt-4.1-nano | todos | 584 | 487 | 97 | 0.662 | 0.838 | 0.801 | 0.0371 |
+| C | openai/gpt-6-luna | score | 55 | 38 | 17 | 0.657 | 0.922 | 0.874 | 0.0483 |
+| C | openai/gpt-6-luna | choice | 53 | 44 | 9 | 0.842 | 0.965 | 0.888 | 0.0772 |
+| C | openai/gpt-6-luna | noul | 52 | 47 | 5 | 0.817 | 0.976 | 0.93 | 0.0462 |
+| C | openai/gpt-6-luna | todos | 160 | 129 | 31 | 0.789 | 0.957 | 0.887 | 0.0694 |

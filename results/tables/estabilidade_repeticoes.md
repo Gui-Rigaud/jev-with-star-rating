@@ -1,0 +1,11 @@
+| condicao | modelo | primitivo | n | fracao_itens_mudou | n_itens_mudou | dp_confianca_medio | dp_confianca_max |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| A | typesafe/jev-1.13 | score | 200 | 0.035 | 7 | 0.00767 | 0.0462 |
+| A | typesafe/jev-1.13 | choice | 200 | 0.01 | 2 | 0.00931 | 0.103 |
+| A | typesafe/jev-1.13 | noul | 200 | 0 | 0 | 0.0071 | 0.0346 |
+| B | openai/gpt-4.1-nano | score | 0 | - | 0 | - | - |
+| B | openai/gpt-4.1-nano | choice | 0 | - | 0 | - | - |
+| B | openai/gpt-4.1-nano | noul | 0 | - | 0 | - | - |
+| C | openai/gpt-6-luna | score | 0 | - | 0 | - | - |
+| C | openai/gpt-6-luna | choice | 0 | - | 0 | - | - |
+| C | openai/gpt-6-luna | noul | 0 | - | 0 | - | - |

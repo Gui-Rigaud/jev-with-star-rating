@@ -1,0 +1,2 @@
+snapshot_inicial,snapshot_final,n,soma_raw_ABC_usd,soma_arquivados_usd,soma_jsonl_total_usd,delta_key_usage_usd,delta_credits_usage_usd,diferenca_saldo_vs_soma_usd,diferenca_pct
+pre_smoke_test,bloqueio_402,2577,0.10905727800000001,0.038254,0.14731127800000002,0.149156546,0.149156546,0.0018452679999999833,1.2371351103826065

@@ -1,0 +1,4 @@
+condicao,modelo,n,n_erros,tempo_parede_s,throughput_chamadas_s,throughput_chamadas_min,workers_final,rpm_limit
+A,typesafe/jev-1.13,1680,0,198.5744,8.460305054427963,507.61830326567775,4,
+B,openai/gpt-4.1-nano,464,16,123.921,3.7443209786880347,224.65925872128207,4,
+C,openai/gpt-6-luna,40,8,152.6997,0.26195205360586826,15.717123216352096,2,18.5
